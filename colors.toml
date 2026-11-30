@@ -1,0 +1,64 @@
+# Aqua Daydream — Opaline Current (OldJobobo)
+# Constrained nacre system: deep-water glass, sea-glass aqua, foam pearl,
+# nacre lilac, ocean-information blue, and sparse shell-apricot light.
+# Canonical Omarchy 4.5+ semantic palette; mirrored in aqua-daydream-base24.yaml.
+mode = "dark"
+
+accent = "#4ecbbe"
+cursor = "#fff9ed"
+selection = "#153b3d"
+selection_foreground = "#06171a"
+selection_background = "#d9e8df"
+muted = "#86aaa5"
+
+# Native Hyprland window borders (rendered by Omarchy's hyprland.lua.tpl)
+hyprland_active_border = "rgba(4ecbbeff) rgba(afaad8ff) rgba(fff9edff) 35deg"
+hyprland_inactive_border = "rgba(5e7f7d66)"
+
+# Deep-water glass surface ramp
+background = "#06171a"
+dark_background = "#031013"
+darker_background = "#01080a"
+lighter_background = "#0b2529"
+
+# Foam-pearl text ramp
+foreground = "#e2f2ea"
+dark_foreground = "#aaccc6"
+light_foreground = "#f1f7ed"
+bright_foreground = "#fff9ed"
+
+# Constrained aquatic semantic roles (base08-base0F)
+red = "#c87368"
+orange = "#d58a70"
+yellow = "#bdaf8a"
+green = "#579b93"
+cyan = "#4eafa9"
+blue = "#668fc0"
+magenta = "#8b88a8"
+brown = "#8d766b"
+
+# Bright ANSI companions (base12-base17)
+bright_red = "#e89878"
+bright_yellow = "#e7d9a7"
+bright_green = "#76bcb2"
+bright_cyan = "#72d9cc"
+bright_blue = "#7ba3d4"
+bright_magenta = "#afaad8"
+
+# Explicit ANSI compatibility mirrors (identical to semantic roles above)
+color0 = "#06171a"
+color1 = "#c87368"
+color2 = "#579b93"
+color3 = "#bdaf8a"
+color4 = "#668fc0"
+color5 = "#8b88a8"
+color6 = "#4eafa9"
+color7 = "#e2f2ea"
+color8 = "#86aaa5"
+color9 = "#e89878"
+color10 = "#76bcb2"
+color11 = "#e7d9a7"
+color12 = "#7ba3d4"
+color13 = "#afaad8"
+color14 = "#72d9cc"
+color15 = "#fff9ed"

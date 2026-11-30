@@ -1,0 +1,146 @@
+# Aqua Daydream — Opaline Current
+# Omarchy 4 shell surfaces; behavior/layout remains user-owned.
+
+[bar]
+background = "#06171a"
+background-alpha = 0.80
+text = "#e2f2ea"
+active = "#c87368"
+scale-with-font = true
+size-horizontal = 30
+size-vertical = 32
+
+[hyprland]
+active-border = "#4ecbbe #afaad8 #fff9ed 35deg"
+active-border-foreground = "#4ecbbe #fff9ed 35deg"
+
+[controls]
+normal-color = "#e2f2ea"
+normal-fill-alpha = 0.04
+normal-border = "#5e7f7d"
+normal-border-width = 1
+normal-border-alpha = 0.56
+hover-cursor-color = "#fff9ed"
+hover-cursor-fill-alpha = 0.09
+hover-cursor-border = "#4ecbbe"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.78
+focus-color = "#fff9ed"
+focus-fill-alpha = 0.12
+focus-border = "hyprland.active-border"
+focus-border-width = 3
+focus-border-alpha = 0.95
+selected-color = "#f1f7ed"
+selected-fill-alpha = 0.20
+selected-border = "#afaad8"
+selected-border-width = 2
+selected-border-alpha = 1.0
+pressed-fill-alpha = 0.26
+selection-fill-alpha = 0.38
+
+[spacing]
+scale = 1.06
+scale-with-font = true
+control-height = 29
+popup-row-height = 31
+panel-gap = 13
+panel-padding = 17
+popup-padding = 13
+
+[font]
+base-size = 12
+caption = 10
+body-small = 11
+body = 12
+subtitle = 13
+heading = 16
+
+[popups]
+background = "#0b2529"
+background-alpha = 0.92
+text = "#e2f2ea"
+border = "hyprland.active-border"
+border-alpha = 0.92
+border-width = 2
+
+[tooltip]
+background = "#0b2529"
+background-alpha = 0.98
+text = "#e2f2ea"
+border = "#5e7f7d"
+border-alpha = 0.95
+
+[notifications]
+background = "#0b2529"
+background-alpha = 0.92
+text = "#e2f2ea"
+border = "hyprland.active-border"
+border-alpha = 0.95
+border-width = 2
+countdown = "#e7d9a7"
+
+[launcher]
+background = "#0b2529"
+background-alpha = 0.92
+text = "#e2f2ea"
+border = "hyprland.active-border"
+border-alpha = 0.95
+border-width = 2
+scrim = "#06171a"
+scrim-alpha = 0.26
+selected-background = "#d9e8df"
+selected-background-alpha = 0.94
+selected-text = "#06171a"
+selected-border = "#afaad8"
+selected-border-alpha = 1.0
+selected-border-width = 2
+
+[menu]
+background = "#0b2529"
+background-alpha = 0.92
+text = "#e2f2ea"
+border = "hyprland.active-border"
+border-alpha = 0.95
+border-width = 2
+scrim = "#06171a"
+scrim-alpha = 0.28
+selected-background = "#d9e8df"
+selected-background-alpha = 0.94
+selected-text = "#06171a"
+selected-border = "#afaad8"
+selected-border-alpha = 1.0
+selected-border-width = 2
+
+[polkit]
+background = "#0b2529"
+background-alpha = 0.97
+text = "#e2f2ea"
+text-error = "#c87368"
+border = "hyprland.active-border"
+border-error = "#c87368"
+border-alpha = 1.0
+scrim = "#06171a"
+scrim-alpha = 0.42
+accent = "#4ecbbe"
+
+[lock]
+background = "#0b2529"
+background-alpha = 0.96
+text = "#e2f2ea"
+placeholder = "#86aaa5"
+text-error = "#c87368"
+border = "#5e7f7d"
+border-active = "hyprland.active-border"
+border-error = "#c87368"
+border-alpha = 1.0
+selection = "#4ecbbe"
+selection-alpha = 0.44
+
+[image-picker]
+scrim = "#06171a"
+scrim-alpha = 0.28
+text = "#e2f2ea"
+selected-border = "#afaad8"
+selected-border-alpha = 1.0
+unselected-border = "#5e7f7d"
+unselected-border-alpha = 0.70
